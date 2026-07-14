@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Ahmed Mechraoui!
+# 👋 Hi, I'm Ahmed Mechraoui
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=800&lines=Computer+Science+Student;AI+Developer;Computer+Vision+Enthusiast;Full-Stack+Developer;Always+Building+Something+Awesome+🚀" />
 
